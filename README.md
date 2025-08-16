@@ -120,3 +120,4 @@ Each chapter contains problem sets to test your understanding and to practice co
 3. **Complete the problem sets** provided at the end of each chapter to solidify your understanding.
 4. **Work on the projects** to apply your knowledge in real-world scenarios.
 # python_crash_course
+# python_crash_course
